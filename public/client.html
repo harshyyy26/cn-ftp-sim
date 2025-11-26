@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Client — File Browser (Readonly)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Client — Files (Download Only)</h1>
+
+    <section class="files-section">
+      <h2>Files on Server</h2>
+      <button id="refresh-btn" class="primary">Refresh List</button>
+      <table id="files-table">
+        <thead>
+          <tr><th>Filename</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="files-body"></tbody>
+      </table>
+    </section>
+
+    <footer>
+      <small>Read-only client: can list & download files. Admin UI is separate.</small>
+    </footer>
+  </div>
+
+  <script src="client.js"></script>
+</body>
+</html>

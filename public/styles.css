@@ -1,83 +1,40 @@
-/* styles.css - clean minimal layout */
+/* styles.css - shared for client & admin */
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f5f8fb;
-  color: #222;
   margin: 0;
-  padding: 20px;
+  padding: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #eef3f9;
 }
-
 .container {
-  max-width: 880px;
-  margin: 0 auto;
+  max-width: 900px;
+  margin: 40px auto;
   background: white;
-  padding: 18px 22px;
-  border-radius: 8px;
-  box-shadow: 0 6px 20px rgba(30,30,60,0.08);
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 8px 26px rgba(0,0,0,0.08);
 }
-
-h1 {
-  margin: 0 0 12px 0;
-  font-size: 22px;
-}
-
+h1 { font-size: 28px; margin-bottom: 20px; font-weight: 600; color: #333; }
+h2 { font-size: 20px; margin-top: 20px; color: #444; }
 .drop-zone {
-  border: 2px dashed #bcd3f6;
-  padding: 30px;
+  border: 3px dashed #1f6bff;
+  padding: 40px;
+  border-radius: 12px;
   text-align: center;
-  border-radius: 8px;
-  margin-bottom: 8px;
-  cursor: pointer;
-  background: linear-gradient(180deg,#ffffff,#f7fbff);
-}
-
-.drop-zone.dragover {
-  background: #e6f0ff;
-  border-color: #6aa0ff;
-}
-
-.browse {
-  color: #0b66ff;
-  text-decoration: underline;
+  background: #f8faff;
+  transition: all 0.25s ease;
   cursor: pointer;
 }
-
-#progress-area {
-  margin-top: 12px;
-}
-
-.progress {
-  display: block;
-  margin-top: 6px;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 12px;
-}
-
-th, td {
-  text-align: left;
-  padding: 8px 6px;
-  border-bottom: 1px solid #eee;
-}
-
-button {
-  background: #0b66ff;
-  color: white;
-  border: none;
-  padding: 6px 10px;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-button.secondary {
-  background: #ff6b6b;
-}
-
-.actions button {
-  margin-right: 6px;
-}
-
-footer { margin-top: 16px; color: #666; font-size: 12px; }
+.drop-zone.dragover { background: #e2ecff; border-color: #0052ff; }
+.browse { color: #0052ff; text-decoration: underline; font-weight: 600; }
+#progress-area { margin-top: 18px; }
+table { width: 100%; margin-top: 15px; border-collapse: collapse; }
+th { background: #1f6bff; color: white; padding: 10px; font-size: 15px; }
+td { padding: 12px; border-bottom: 1px solid #ddd; }
+button { padding: 8px 15px; border: none; border-radius: 6px; cursor: pointer; font-size: 14px; }
+button.primary { background: #1f6bff; color: white; }
+button.secondary { background: #ff4e4e; color: white; }
+.actions button { margin-right: 8px; }
+.admin-token { margin-bottom: 14px; }
+.admin-token input { padding: 8px; border-radius: 6px; border: 1px solid #ccc; margin-left: 10px; width: 320px; }
+footer { margin-top: 20px; text-align: center; color: #666; }
+.progress { display:block; margin-top:8px; width:100%; }
